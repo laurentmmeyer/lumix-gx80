@@ -1,0 +1,23 @@
+.gitignore
+  s_4de791c7271177::t_88ecfe71ee699b 1-5
+gx80_pull.py
+  s_4de791c7271177::t_08c6c9a481423f 1-497
+set_capture_mtime.py
+  s_4de791c7271177::t_84564a729faf2f 1-225
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.3",
+  "base_commit_sha": "98942509971a69cb18bdb8b5e21458025bc679b5",
+  "prompts": {},
+  "sessions": {
+    "s_4de791c7271177": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6e633f4c-a437-4d6e-9e56-cb20b3c023a2",
+        "model": "unknown"
+      },
+      "human_author": "Laurent Meyer <laurent@aheadhealth.com>"
+    }
+  }
+}
