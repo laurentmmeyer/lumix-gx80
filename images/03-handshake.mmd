@@ -1,0 +1,16 @@
+sequenceDiagram
+    participant Mac as gx80_pull.py
+    participant Cam as GX80 (192.168.54.1)
+    participant You as Camera screen
+
+    Mac->>Cam: cam.cgi?mode=accctrl&type=req_acc
+    Cam-->>Mac: ok_under_research,GX80-...
+    Cam->>You: shows "accept connection?" prompt
+    You-->>Cam: you press Accept
+    Note over Mac,Cam: calling any command before this returns err_reject
+    Mac->>Cam: cam.cgi?mode=camcmd&value=playmode
+    Cam-->>Mac: ok
+    Mac->>Cam: SOAP Browse (port 60606, ObjectID=0)
+    Cam-->>Mac: DIDL-Lite XML, paginated (flat list)
+    Mac->>Cam: GET /DO1050634.JPG (port 50001)
+    Cam-->>Mac: original file bytes

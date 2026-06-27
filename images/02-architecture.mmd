@@ -1,0 +1,17 @@
+flowchart LR
+    subgraph MAC["MacBook Air"]
+        S["gx80_pull.py"]
+    end
+    subgraph CAM["GX80 WiFi access point (192.168.54.1)"]
+        direction TB
+        SP[" "]
+        P80["Port 80: cam.cgi control API<br/>(login, playback mode)"]
+        P606["Port 60606: DLNA catalog<br/>(list of media)"]
+        P500["Port 50001: file server<br/>(actual JPG / MP4)"]
+        SP ~~~ P80
+    end
+    S -- "1. authenticate,<br/>switch to playback" --> P80
+    S -- "2. browse the catalog" --> P606
+    S -- "3. download originals" --> P500
+    classDef hidden fill:none,stroke:none;
+    class SP hidden;

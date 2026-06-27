@@ -1,5 +1,7 @@
-# Whitelist: ignore everything, then allow only the code.
+# 'article' branch: code plus the blog post and its images.
 /*
 !/.gitignore
 !/gx80_pull.py
 !/set_capture_mtime.py
+!/blog-gx80-wifi-import.md
+!/images/

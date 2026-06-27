@@ -1,0 +1,11 @@
+flowchart TD
+    A["I want my GX80 photos<br/>on my MacBook Air"] --> B{"SD card reader<br/>on the Mac?"}
+    B -- "No, the Air has none" --> C{"USB-C to micro-USB<br/>cable on hand?"}
+    B -- "Yes" --> Z["Use a card reader<br/>(easy, but not my case)"]
+    C -- "No, don't own one" --> R{"Borrow a friend's<br/>card reader?"}
+    C -- "Yes" --> Y["Tether over USB<br/>(PTP works on cable only)"]
+    R -- "His reader is micro SD,<br/>GX80 card is full-size,<br/>won't fit" --> D{"Camera has WiFi.<br/>Use PTP/IP?"}
+    R -- "Yes, fits" --> Z
+    D -- "GX80 has NO PTP/IP<br/>over WiFi" --> E["Image Capture, Photos,<br/>gphoto2 all fail"]
+    E --> F["Talk to the camera's own<br/>cam.cgi + DLNA over WiFi"]
+    F --> G["Write a small script"]

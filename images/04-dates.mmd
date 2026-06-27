@@ -1,0 +1,10 @@
+flowchart TD
+    A["DLNA catalog has<br/>NO date field"] --> B["HEAD each file<br/>read X-REC_DATE_TIME header"]
+    B --> C{"date >= --since ?"}
+    C -- "No, older" --> D["stop early<br/>(catalog is newest-first)"]
+    C -- "Yes" --> E["download original<br/>(parallel + retries)"]
+    E --> F{"file type?"}
+    F -- "JPG" --> G["read EXIF<br/>DateTimeOriginal"]
+    F -- "MP4 / MOV" --> H["read QuickTime mvhd atom<br/>(local time, not UTC)"]
+    G --> I["set file mtime<br/>to capture date"]
+    H --> I
