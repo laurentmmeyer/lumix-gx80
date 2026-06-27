@@ -1,0 +1,5 @@
+# Whitelist: ignore everything, then allow only the code.
+/*
+!/.gitignore
+!/gx80_pull.py
+!/set_capture_mtime.py
