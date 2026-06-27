@@ -1,0 +1,35 @@
+.gitignore
+  s_4de791c7271177::t_4ffb4c259b0f68 1,6-7
+images/02-architecture.mmd
+  s_4de791c7271177::t_fe53bf37c8fecc 5-6,8-10
+  s_4de791c7271177::t_2801e4aade11ca 7,11-17
+  s_4de791c7271177::t_87a85c1d0eac7f 2-4
+  s_4de791c7271177::t_befb3c08ab2e7a 1
+blog-gx80-wifi-import.md
+  s_4de791c7271177::t_2a80847ffcd0fb 192
+  s_4de791c7271177::t_b7b6c534cb4ad7 162
+  s_4de791c7271177::t_d9d19825ad13f6 169-182
+  s_4de791c7271177::t_4b74acc3515c51 159-161
+  s_4de791c7271177::t_1424b213c3501b 163-168
+  s_4de791c7271177::t_b272e879d611b9 183-185,189-191
+  s_4de791c7271177::t_174e00e8bf374f 193-195
+  s_4de791c7271177::t_5fb8629d7e5af4 1-158,186-188,196-199
+images/01-why-wifi.mmd
+  s_4de791c7271177::t_c22e2db3f61d86 1-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.3",
+  "base_commit_sha": "748335d733b2ff4e59d702d85e2c068cb2a34942",
+  "prompts": {},
+  "sessions": {
+    "s_4de791c7271177": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6e633f4c-a437-4d6e-9e56-cb20b3c023a2",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Laurent Meyer <laurent@aheadhealth.com>"
+    }
+  }
+}
